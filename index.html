@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theo's Island · Frena</title>
+  <meta name="description" content="Uma ilha flutuante no topo do Windows com música, letra, tarefas, Pomodoro, lembrete de água e seus agentes de IA. Grátis.">
+  <link rel="icon" href="assets/theo.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><span class="brand-dot"></span>Frena</a>
+    <nav>
+      <a href="#recursos">Recursos</a>
+      <a href="#agentes">Agentes de IA</a>
+      <a href="#privacidade">Privacidade</a>
+      <a href="#novidades">Novidades</a>
+    </nav>
+    <a class="btn btn-accent" href="#baixar" style="padding:9px 18px;font-size:14px">Baixar</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Grátis · Windows 10 e 11</span>
+      <h1>Uma ilha no topo da tela.<br><em>Tudo o que você precisa</em>, sem sair do que está fazendo.</h1>
+      <p class="lead">O Theo's Island mostra a música, a letra, suas tarefas, o Pomodoro e o que seus agentes de IA estão fazendo, numa pílula discreta que abre quando você passa o mouse.</p>
+      <div class="cta">
+        <a class="btn btn-accent" href="#baixar">Baixar grátis</a>
+        <a class="btn btn-ghost" href="#recursos">Ver o que faz</a>
+      </div>
+
+      <div class="stage">
+        <div class="desk" tabindex="0" aria-label="Exemplo da ilha: passe o mouse para abrir">
+          <div class="island">
+            <div class="island-closed">
+              <img class="theo" src="assets/theo.png" alt="">
+              <span class="song">♪ Lo-fi para trabalhar · Theo Beats</span>
+              <span class="bars"><i></i><i></i><i></i></span>
+              <span class="clock" id="clock">09:23</span>
+            </div>
+            <div class="island-open">
+              <div class="tabs"><span class="on">Início</span><span>Tarefas</span><span>Foco</span><span>Música</span><span>Agentes</span></div>
+              <img class="theo" src="assets/theo.png" alt="">
+              <div>
+                <small>Bom dia!</small>
+                <h4>Lo-fi para trabalhar</h4>
+                <small>Tocando no Spotify · 3 tarefas para hoje · 2 copos de água</small>
+                <div class="bar"><i></i></div>
+              </div>
+            </div>
+          </div>
+          <div class="hint">Passe o mouse aqui</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recursos" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Pequena por fora, cheia de coisa por dentro</h2>
+        <p>Fica quietinha no topo e não rouba o foco. O clique fora dela passa direto para o que estiver embaixo.</p>
+      </div>
+      <div class="grid">
+        <div class="card"><div class="ico">♪</div><h3>Música de qualquer player</h3><p>Spotify, YouTube no navegador, o que for: capa, controles e barra de progresso.</p></div>
+        <div class="card"><div class="ico">“</div><h3>Letra sincronizada</h3><p>A frase do momento aparece na própria ilha fechada, acompanhando a música.</p></div>
+        <div class="card"><div class="ico">✓</div><h3>Tarefas do dia</h3><p>Escreve e dá Enter. As que ficaram para trás vêm junto no dia seguinte.</p></div>
+        <div class="card"><div class="ico">◔</div><h3>Pomodoro</h3><p>Foco e pausas com um anel em volta do mascote e aviso no fim de cada etapa.</p></div>
+        <div class="card"><div class="ico">💧</div><h3>Lembrete de água</h3><p>Meta do dia, copo que enche e um lembrete gentil de tempos em tempos.</p></div>
+        <div class="card"><div class="ico">⌨</div><h3>Do seu jeito</h3><p>Cor, tamanho, monitor, atalho de teclado e some sozinha em tela cheia.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agentes">
+    <div class="wrap">
+      <div class="grid">
+        <div class="card wide">
+          <div>
+            <div class="ico">✦</div>
+            <h3 style="font-size:24px;letter-spacing:-.02em">Seus agentes de IA, à vista</h3>
+            <p>Claude Code, Codex, Cursor e outros aparecem na ilha, cada um com seu mascote, mostrando o que estão fazendo agora.</p>
+            <ul>
+              <li>Passo a passo do plano de cada agente</li>
+              <li>Aviso quando um deles está esperando você</li>
+              <li>Aprovar ou recusar um comando ali mesmo</li>
+              <li>Pedir tarefas ao Claude Code direto pela ilha</li>
+            </ul>
+          </div>
+          <div class="agents" aria-hidden="true">
+            <div class="agent"><span class="dot" style="--c:#34d3c6"></span><div><b>Claude Code</b><span>Rodando os testes…</span></div></div>
+            <div class="agent"><span class="dot" style="--c:#f59e0b"></span><div><b>Codex</b><span>Esperando sua aprovação</span></div></div>
+            <div class="agent"><span class="dot" style="--c:#a78bfa"></span><div><b>Cursor</b><span>Terminou ✓</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacidade" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Tudo fica no seu computador</h2>
+        <p>Sem conta, sem anúncio, sem rastreamento.</p>
+      </div>
+      <div class="promise">
+        <div><b>Sem cadastro</b><p>Instala e usa. Não pedimos e-mail nem nome.</p></div>
+        <div><b>Seus dados são seus</b><p>Tarefas, água e configurações ficam numa pasta do seu usuário.</p></div>
+        <div><b>Só o necessário sai</b><p>Nome da música para buscar a letra e a checagem de versão nova. Dá para desligar os dois.</p></div>
+        <div><b>Atualizações assinadas</b><p>O app só instala versões publicadas pela Frena.</p></div>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a href="privacidade.html">Ler a política de privacidade completa →</a></p>
+    </div>
+  </section>
+
+  <section id="novidades">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Novidades</h2>
+        <p>O app se atualiza sozinho. Isto é o que chegou por último.</p>
+      </div>
+      <div class="release">
+        <h3>0.10.0 <small>16/12/2026</small></h3>
+        <ul>
+          <li>Nova aba Agentes: a ilha mostra o que o Claude Code e outros agentes de IA estão fazendo, passo a passo, cada um com seu mascote.</li>
+          <li>Dá para pedir tarefas ao Claude Code direto pela ilha, com fila, botão de parar e desfazer o que ele mudou.</li>
+          <li>Quando um agente pede permissão para fazer algo, a ilha pergunta e você aprova ou recusa ali mesmo.</li>
+          <li>Tarefas: as feitas vão para o fim, editar com duplo clique e atalho Ctrl+Alt+T.</li>
+        </ul>
+      </div>
+      <div class="release">
+        <h3>0.8.0 <small>15/12/2026</small></h3>
+        <ul><li>As atualizações agora são assinadas: a ilha só instala versões publicadas pela Frena.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="baixar" class="alt download">
+    <div class="wrap">
+      <img class="theo-big" src="assets/theo.png" alt="Theo, o mascote">
+      <div class="section-head" style="margin-bottom:28px">
+        <h2>Baixe o Theo's Island</h2>
+        <p>Grátis. Windows 10 (versão 2004 ou mais nova) e Windows 11.</p>
+      </div>
+      <a class="btn btn-accent" href="https://github.com/PatricFrena/theos-island-releases/raw/main/FrenaTecnologia.TheosIsland-win.msi">Baixar o instalador (.msi)</a>
+      <div class="steps">
+        <b>O Windows pode mostrar um aviso azul.</b> É porque somos um projeto pequeno e o instalador ainda não tem certificado pago. Para continuar:
+        <ol>
+          <li>Clique em <b>Mais informações</b>.</li>
+          <li>Clique em <b>Executar assim mesmo</b>.</li>
+        </ol>
+        Instala só para o seu usuário, sem pedir administrador, e baixa o .NET 10 se faltar.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Frena</span>
+    <nav>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="termos.html">Termos de uso</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Relógio da ilha de exemplo com a hora de verdade.
+  const clock = document.getElementById('clock');
+  const tick = () => clock.textContent = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+  tick(); setInterval(tick, 10000);
+</script>
+</body>
+</html>
