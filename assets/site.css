@@ -51,7 +51,7 @@ img { display: block; max-width: 100%; }
 .stage { margin: 64px auto 0; max-width: 760px; position: relative; }
 .desk { border-radius: var(--radius); border: 1px solid var(--stroke); background: linear-gradient(160deg, #20323a 0%, #161a26 45%, #241a2c 100%); padding: 22px 22px 150px; position: relative; overflow: hidden; }
 .island { margin: 0 auto; background: #000; border-radius: 999px; height: 46px; width: 360px; display: flex; align-items: center; gap: 12px; padding: 0 16px 0 8px; box-shadow: 0 14px 40px rgba(0, 0, 0, .55); transition: width .45s cubic-bezier(.3, 1.4, .5, 1), height .45s cubic-bezier(.3, 1.4, .5, 1), border-radius .45s; overflow: hidden; cursor: default; }
-.island .theo { width: 32px; height: 32px; animation: bob 3s ease-in-out infinite; }
+.island .theo { width: 32px; height: 32px; object-fit: contain; animation: bob 3s ease-in-out infinite; }
 .island .song { flex: 1; font-size: 13px; color: #ddd; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; }
 .island .bars { display: flex; gap: 2px; align-items: flex-end; height: 14px; }
 .island .bars i { width: 3px; background: var(--accent); border-radius: 2px; animation: eq 1s ease-in-out infinite; }
@@ -66,7 +66,7 @@ img { display: block; max-width: 100%; }
 .island-open .tabs { grid-column: 1 / -1; display: flex; gap: 8px; }
 .island-open .tabs span { font-size: 12px; padding: 4px 11px; border-radius: 999px; background: #1d1d22; color: var(--muted); }
 .island-open .tabs span.on { background: #2b2b33; color: var(--text); }
-.island-open .theo { width: 80px; height: 80px; animation: bob 3s ease-in-out infinite; }
+.island-open .theo { width: 80px; height: 80px; object-fit: contain; animation: bob 3s ease-in-out infinite; }
 .island-open h4 { margin: 4px 0 2px; font-size: 16px; }
 .island-open small { color: var(--muted); font-size: 13px; }
 .island-open .bar { height: 4px; border-radius: 2px; background: #2b2b33; margin-top: 14px; overflow: hidden; }
@@ -140,3 +140,9 @@ footer a:hover { color: var(--text); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Conheça o Theo ---------- */
+.moods { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
+.moods figure { margin: 0; padding: 22px 12px 16px; text-align: center; background: var(--card); border: 1px solid var(--stroke); border-radius: var(--radius); }
+.moods img { width: 118px; height: 122px; object-fit: contain; }
+.moods figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
