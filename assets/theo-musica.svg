@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 250"><style>.wag{animation:wag .5s ease-in-out infinite alternate}@keyframes wag{from{transform:rotate(-8deg)}to{transform:rotate(10deg)}}</style>
-    <g class="wag" style="transform-origin:180px 226px">
-      <path d="M202.6,204.4 Q202.1,220.6 195.3,224.0 Q190.8,236.4 184.5,229.8 Q177.7,233.8 174.2,219.7 Q167.8,213.7 168.5,197.5 Q164.8,183.7 169.4,171.6 Q169.9,155.4 176.7,152.0 Q181.2,139.6 187.5,146.2 Q194.3,142.2 197.8,156.3 Q204.2,162.3 203.5,178.5 Q207.2,192.3 202.6,204.4Z" fill="#f2e9dc" transform="rotate(18 186 188)"/>
-      <path d="M195.8,197.6 Q195.7,210.2 192.4,215.3 Q189.8,224.1 186.4,219.4 Q182.8,219.1 181.3,207.5 Q178.8,198.3 180.2,186.4 Q180.3,173.8 183.6,168.7 Q186.2,159.9 189.6,164.6 Q193.2,164.9 194.7,176.5 Q197.2,185.7 195.8,197.6Z" fill="#fffaf2" fill-opacity=".45" transform="rotate(18 186 188)"/>
-      <path d="M208.7,154.3 Q206.7,160.4 199.3,159.0 Q191.9,160.7 189.6,154.7 Q184.2,150.3 189.3,145.7 Q191.3,139.6 198.7,141.0 Q206.1,139.3 208.4,145.3 Q213.8,149.7 208.7,154.3Z" fill="#fcf9f3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 250"><style>.wag{animation:wag .5s ease-in-out infinite alternate}@keyframes wag{from{transform:rotate(-12deg)}to{transform:rotate(1deg)}}</style>
+    <g class="wag" style="transform-origin:170px 236px">
+      <path d="M168,224 C186,219 206,223 215,231 C220,237 218,244 210,246 C196,249 180,248 168,245 Z" fill="#f2e9dc"/>
+      <path d="M177,235 C189,231 200,231 208,235" fill="none" stroke="#d8cbb8" stroke-opacity=".9" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M179,243 C191,241 201,241 209,242" fill="none" stroke="#d8cbb8" stroke-opacity=".9" stroke-width="2.4" stroke-linecap="round"/>
+      <ellipse cx="211" cy="238" rx="8" ry="7" transform="rotate(-20 211 238)" fill="#fcf9f3"/>
     </g>
     <path d="M62,172 C52,216 78,246 120,246 C162,246 188,216 178,172 C172,144 148,132 120,132 C92,132 68,144 62,172 Z" fill="#f2e9dc"/>
     <path d="M70,196 C66,222 84,242 100,244 L100,200 Z M170,196 C174,222 156,242 140,244 L140,200 Z" fill="#d8cbb8" fill-opacity=".35"/>
